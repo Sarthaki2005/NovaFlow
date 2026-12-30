@@ -1,0 +1,48 @@
+2026-12-30T13:07:17+00:00
+Running ./build/bench_pool
+Run on (4 X 2595.05 MHz CPU s)
+CPU Caches:
+  L1 Data 32 KiB (x2)
+  L1 Instruction 64 KiB (x2)
+  L2 Unified 512 KiB (x2)
+  L3 Unified 4096 KiB (x1)
+Load Average: 0.30, 0.17, 0.18
+---------------------------------------------------------------------------------------------------------------
+Benchmark                                                     Time             CPU   Iterations UserCounters...
+---------------------------------------------------------------------------------------------------------------
+BM_Sequential_Imbalanced/20000/real_time_mean               851 ms          873 ms            5 items_per_second=23.5066k/s
+BM_Sequential_Imbalanced/20000/real_time_median             859 ms          881 ms            5 items_per_second=23.2815k/s
+BM_Sequential_Imbalanced/20000/real_time_stddev            25.5 ms         25.4 ms            5 items_per_second=726.589/s
+BM_Sequential_Imbalanced/20000/real_time_cv                3.00 %          2.91 %             5 items_per_second=3.09%
+BM_GlobalQueue_Imbalanced/20000/real_time_mean              396 ms         60.4 ms            5 items_per_second=51.6994k/s
+BM_GlobalQueue_Imbalanced/20000/real_time_median            361 ms         63.7 ms            5 items_per_second=55.4565k/s
+BM_GlobalQueue_Imbalanced/20000/real_time_stddev           71.1 ms         6.74 ms            5 items_per_second=8.72758k/s
+BM_GlobalQueue_Imbalanced/20000/real_time_cv              17.94 %         11.16 %             5 items_per_second=16.88%
+BM_WorkStealing_Imbalanced/20000/real_time_mean             333 ms         15.8 ms            5 items_per_second=60.2036k/s
+BM_WorkStealing_Imbalanced/20000/real_time_median           324 ms         14.8 ms            5 items_per_second=61.7766k/s
+BM_WorkStealing_Imbalanced/20000/real_time_stddev          23.2 ms         1.52 ms            5 items_per_second=3.86904k/s
+BM_WorkStealing_Imbalanced/20000/real_time_cv              6.96 %          9.60 %             5 items_per_second=6.43%
+BM_OpenMP_Static_Imbalanced/20000/real_time_mean            807 ms          882 ms            5 items_per_second=24.8651k/s
+BM_OpenMP_Static_Imbalanced/20000/real_time_median          815 ms          890 ms            5 items_per_second=24.5512k/s
+BM_OpenMP_Static_Imbalanced/20000/real_time_stddev         55.1 ms         60.2 ms            5 items_per_second=1.74675k/s
+BM_OpenMP_Static_Imbalanced/20000/real_time_cv             6.83 %          6.82 %             5 items_per_second=7.02%
+BM_OpenMP_Dynamic_Imbalanced/20000/real_time_mean           351 ms          350 ms            5 items_per_second=58.4275k/s
+BM_OpenMP_Dynamic_Imbalanced/20000/real_time_median         312 ms          312 ms            5 items_per_second=64.1167k/s
+BM_OpenMP_Dynamic_Imbalanced/20000/real_time_stddev        68.4 ms         66.5 ms            5 items_per_second=9.6253k/s
+BM_OpenMP_Dynamic_Imbalanced/20000/real_time_cv           19.48 %         19.04 %             5 items_per_second=16.47%
+BM_GlobalQueue_WorkerSpawned/20000/real_time_mean           343 ms         51.3 ms            5 items_per_second=58.374k/s
+BM_GlobalQueue_WorkerSpawned/20000/real_time_median         341 ms         51.2 ms            5 items_per_second=58.6367k/s
+BM_GlobalQueue_WorkerSpawned/20000/real_time_stddev        5.86 ms         1.45 ms            5 items_per_second=997.3/s
+BM_GlobalQueue_WorkerSpawned/20000/real_time_cv            1.71 %          2.83 %             5 items_per_second=1.71%
+BM_WorkStealing_WorkerSpawned/20000/real_time_mean          319 ms         39.6 ms            5 items_per_second=62.8423k/s
+BM_WorkStealing_WorkerSpawned/20000/real_time_median        313 ms         40.3 ms            5 items_per_second=63.8592k/s
+BM_WorkStealing_WorkerSpawned/20000/real_time_stddev       16.3 ms         3.14 ms            5 items_per_second=3.01976k/s
+BM_WorkStealing_WorkerSpawned/20000/real_time_cv           5.10 %          7.93 %             5 items_per_second=4.81%
+BM_GlobalQueue_MicroTasks/50000/real_time_mean             2035 ms         1408 ms            5 items_per_second=25.2172k/s
+BM_GlobalQueue_MicroTasks/50000/real_time_median           2150 ms         1497 ms            5 items_per_second=23.2591k/s
+BM_GlobalQueue_MicroTasks/50000/real_time_stddev            338 ms          230 ms            5 items_per_second=4.90901k/s
+BM_GlobalQueue_MicroTasks/50000/real_time_cv              16.60 %         16.36 %             5 items_per_second=19.47%
+BM_WorkStealing_MicroTasks/50000/real_time_mean            52.8 ms         46.5 ms            5 items_per_second=975.323k/s
+BM_WorkStealing_MicroTasks/50000/real_time_median          48.1 ms         43.0 ms            5 items_per_second=1.04011M/s
+BM_WorkStealing_MicroTasks/50000/real_time_stddev          11.3 ms         7.38 ms            5 items_per_second=162.895k/s
+BM_WorkStealing_MicroTasks/50000/real_time_cv             21.36 %         15.90 %             5 items_per_second=16.70%
